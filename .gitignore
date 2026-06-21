@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated threat models (written to target repos, not this skill repo)
+THREAT_MODEL.md
